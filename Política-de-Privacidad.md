@@ -54,4 +54,4 @@ Es posible que la política de privacidad actual se actualice con el paso del ti
 
 # Contacto
 
-Para cualquier consulta, eliminación de cuenta o soporte técnico: CodeRiv@gmail.com
+Para cualquier consulta, eliminación de cuenta o soporte técnico: coderiv@gmail.com
