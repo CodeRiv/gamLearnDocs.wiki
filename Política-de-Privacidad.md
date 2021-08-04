@@ -47,3 +47,11 @@ Los datos mencionados anteriormente se utilizan con estos fines:
 * Monitorizar el uso del servicio para realizar mejoras.
 * Detectar fallas o problemas técnicos.
 * Proveer anuncios personalizados en relación a la política de privacidad de AdMob.
+
+# Cambios en la política de privacidad
+
+Es posible que la política de privacidad actual se actualice con el paso del tiempo, tomando vigencia inmediatamente, siendo notificado a través de la aplicación. 
+
+# Contacto
+
+Para cualquier consulta, eliminación de cuenta o soporte técnico: CodeRiv@gmail.com
