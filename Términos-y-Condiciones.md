@@ -11,12 +11,11 @@ Al utilizar DidaCode se compromete a mantener la información de usuario veraz, 
 
 Estas condiciones pueden ser actualizados en cualquier momento, siendo notificado a través de la aplicación, con efecto inmediato, si el usuario continua utilizando la aplicación, se comprenderá que aceptó las nuevas condiciones.
 
-La aplicación permite la subida de imágenes para establecer la foto de perfil del usuario, en adelante, descrito como "Su contenido". Usted garantiza y garantiza que su contenido es original y que solo usted posee los derechos de ese contenido, incluido el derecho de ceder todos los derechos y licencias de estas Condiciones sin que CodeRiv incurra en obligaciones con terceros o responsabilidades derivadas del ejercicio de tales derechos y licencias. Todo el contenido es de su exclusiva responsabilidad, y no nos hacemos responsables del material que usted envíe, publique o ponga a disposición a los demás. Al subir su contenido en el servicio, nos otorga una licencia no exclusiva, perpetua, libre de derechos, transferible, susceptible de sublicenciamiento, y universal de usar, albergar, reproducir, modificar, adaptar, publicar, traducir, crear obras derivadas, distribuir, ejecutar y mostrar Su Contenido en relación al funcionamiento y prestación del Servicio.
+La aplicación permite la subida de imágenes para establecer la foto de perfil del usuario, en adelante, descrito como "Su contenido". Usted garantiza y garantiza que su contenido es original y que solo usted posee los derechos de ese contenido, incluido el derecho de ceder todos los derechos y licencias de estas Condiciones sin que CodeRiv incurra en obligaciones con terceros o responsabilidades derivadas del ejercicio de tales derechos y licencias. Todo el contenido es de su exclusiva responsabilidad, y no nos hacemos responsables del material que usted envíe, publique o ponga a disposición a los demás. 
 
-No garantizamos la precisión del contenido y comprende y acepta que podría tener acceso a material ofensivo o desagradable y que no nos hacemos responsables de daños o errores en el contenido del usuario. Nos reservamos el derecho de eliminar su contenido del servicio con o sin previo aviso por cualquier motivo o sin motivo. 
+Al subir su contenido en el servicio, nos otorga una licencia no exclusiva, perpetua, libre de derechos, transferible, susceptible de sublicenciamiento, y universal de usar, albergar, reproducir, modificar, adaptar, publicar, traducir, crear obras derivadas, distribuir, ejecutar y mostrar Su Contenido en relación al funcionamiento y prestación del Servicio.
 
-Está completamente prohibido publicar, enviar, transmitir o divulgar material obsceno, ilegal o perturbador, nos reservamos el derecho de suspender o eliminar 
-
+No garantizamos la precisión del contenido y comprende y acepta que podría tener acceso a material ofensivo o desagradable y que no nos hacemos responsables de daños o errores en el contenido del usuario. Nos reservamos el derecho de eliminar su contenido del servicio con o sin previo aviso por cualquier motivo o sin motivo, está completamente prohibido publicar, enviar, transmitir o divulgar material obsceno, ilegal o perturbador.
 ## Acceso
 
 La aplicación se ofrece de manera gratuita al usuario, sin embargo, es responsabilidad del usuario el tener acceso a un dispositivo compatible, así como el acceso a internet de forma persistente y todo lo necesario para poder ejecutar la aplicación, debiendo realizar el pago de todos los cargos que eso conlleva.
@@ -25,4 +24,12 @@ No se garantiza el acceso total y nos reservamos el derecho, con o sin previo av
 
 ## Servicios
 
-Nos reservamos el derecho de modificar, suspender, 
+Nos reservamos el derecho de modificar, suspender, ampliar y determinar en cualquier momento el contenido de las lecciones de la aplicación, sin previo aviso, los cambios de las lecciones serán notificadas a través de la aplicación. Así como nos reservamos el derecho de suspender o restringir el acceso a su cuenta con o previo aviso.
+
+Nos reservamos el derecho de limitar el funcionamiento de la aplicación en dispositivos rooteados. 
+
+## Privacidad
+
+Usted acepta que podemos utilizar servicios de terceros para proveerle el servicio, mostrar anuncios y recopilar información del dispositivo para detectar fallos y mejorar la aplicación, la información de como obtenemos y procesamos los datos se encuentran en la política de privacidad: https://github.com/CodeRiv/gamLearnDocs/wiki/Pol%C3%ADtica-de-Privacidad
+
+
