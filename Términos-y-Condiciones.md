@@ -33,3 +33,12 @@ Nos reservamos el derecho de limitar el funcionamiento de la aplicación en disp
 Usted acepta que podemos utilizar servicios de terceros para proveerle el servicio, mostrar anuncios y recopilar información del dispositivo para detectar fallos y mejorar la aplicación, la información de como obtenemos y procesamos los datos se encuentran en la política de privacidad: https://github.com/CodeRiv/gamLearnDocs/wiki/Pol%C3%ADtica-de-Privacidad
 
 
+## Limitación de responsabilidad
+
+El uso de la aplicación es de **completa responsabilidad del usuario**, liberando a CodeRiv de toda responsabilidad por daños y prejuicios, la aplicación se presta "tal y como es", sin ninguna clase de garantía, no obstante, CodeRiv se compromete en lo posible en contribuir a la calidad de la aplicación mediante actualizaciones de contenido, sin garantizar precisión del contenido.
+
+CodeRiv no es responsable de ningún daño que se produzca en relación con la descarga o uso de la aplicación, tales como los producidos como consecuencia de fallos, averías o bloqueos en el funcionamiento, tampoco será responsable por los daños producidos por un mal uso de la aplicación.
+
+## Licencia 
+
+CodeRiv le ofrece una licencia limitada, no exclusiva y revocable para el uso de DidaCode, para descarga, registro y uso de la aplicación exclusivamente de uso personal. No se le otorga el derecho de conceder licencias, volver a publicar, distribuir, copiar, ceder, sublicenciar, vender o utilizar la aplicación para otros propósitos no personales, así como tampoco descompilar, descifrar, realizar ingeniería inversa o alterar la aplicación o su diseño.
